@@ -1,0 +1,6 @@
+{
+  "name": "SyllabusGPT",
+  "description": "Domain-specific AI study assistant grounded strictly in Software Project Management (Hughes, Cotterell & Mall), Software Engineering (Pressman), and your uploaded PDF textbooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
